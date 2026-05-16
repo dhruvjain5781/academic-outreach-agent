@@ -107,11 +107,11 @@ Then open Claude Desktop and say:
 ### Option B — Standalone CLI
 
 ```bash
-ANTHROPIC_API_KEY=sk-ant-... .venv/bin/python cli.py
+ANTHROPIC_API_KEY=sk-ant-
 ```
 
 Then type:
-> "Start the outreach agent. My resume is at /path/to/resume.pdf"
+> "My resume is at /path/to/resume.pdf"
 
 ---
 
@@ -141,7 +141,7 @@ Faculty with no papers since 2024 are flagged with ⚠ in the shortlist.
 
 ## Data Files
 
-All state lives in `data/` — none of it is committed to git.
+All state lives in `data/`
 
 | File | Contents |
 |---|---|
@@ -156,15 +156,6 @@ All state lives in `data/` — none of it is committed to git.
 
 ---
 
-## Clearing Cache
-
-```bash
-# Force fresh faculty discovery for all universities
-rm -rf data/faculty_cache/
-rm -f data/csrankings_cache.csv
-```
-
----
 
 ## Tech Stack
 
